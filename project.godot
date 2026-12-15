@@ -1,0 +1,20 @@
+; Thousands of actors at three levels of detail: a small Godot 4 example.
+
+config_version=5
+
+[application]
+
+config/name="Crowd Levels Skeleton"
+run/main_scene="res://demo/demo.tscn"
+config/features=PackedStringArray("4.4")
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0
+environment/defaults/default_clear_color=Color(0.07, 0.063, 0.11, 1)
